@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="planner">
+    <h1>Daily Study Planner</h1>
+    <p class="subtitle">A tiny place to keep track of what you want to learn.</p>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Add a study task..." required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <ul id="task-list"></ul>
+    <p id="empty-message">No tasks yet. Add your first one!</p>
+    <p class="count"><span id="remaining">0</span> task(s) remaining</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
